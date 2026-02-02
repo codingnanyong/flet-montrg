@@ -4,7 +4,7 @@
 
 ## 📁 프로젝트 구조
 
-```
+```text
 thresholds-service/
 ├── app/
 │   ├── __init__.py
@@ -42,17 +42,20 @@ thresholds-service/
 ## ⚙️ 설치 및 실행
 
 ### 1. 📦 의존성 설치
+
 ```bash
 pip install -r requirements.txt
 ```
 
 ### 2. 🔧 환경 변수 설정
+
 ```bash
 cp env.example .env
 # .env 파일을 편집하여 필요한 설정을 변경
 ```
 
 ### 3. ▶️ 애플리케이션 실행
+
 ```bash
 # 개발 모드
 python -m app.main
@@ -62,6 +65,7 @@ uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 ```
 
 ### 4. 🐳 Docker 실행
+
 ```bash
 docker build -t thresholds-service .
 docker run -p 8000:8000 thresholds-service
@@ -69,8 +73,8 @@ docker run -p 8000:8000 thresholds-service
 
 ## 📘 API 문서
 
-- Swagger UI: http://localhost:8000/docs
-- ReDoc: http://localhost:8000/redoc
+- Swagger UI: [http://localhost:8000/docs]
+- ReDoc: [http://localhost:8000/redoc]
 
 ## 🧪 테스트
 
