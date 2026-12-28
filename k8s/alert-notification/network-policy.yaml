@@ -15,7 +15,7 @@ spec:
   egress:
     - to:
         - ipBlock:
-            cidr: 10.0.0.0/32 # Postgres (storage_network; 172.18.0.x은 registry)
+            cidr: 10.0.0.0/32 # Postgres (storage_network; 172.18.0.x는 registry)
       ports:
         - protocol: TCP
           port: 5432
